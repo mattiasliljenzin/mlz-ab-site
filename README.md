@@ -93,4 +93,5 @@ till exempel Loopia, One.com eller Namecheap) med företagets organisationsnumme
 
 - Texterna står direkt i HTML-filerna.
 - När ett spel finns i App Store: byt etiketten `Kommer snart till App Store`
-  mot en länk till spelets App Store-sida.
+  mot en länk till spelets App Store-sida. Draklekar har länken sedan 2026-12-12
+  (<https://apps.apple.com/se/app/pyre-och-nos-draklekar/id6835108105>), både som knapp på spelsidan och som Smart App Banner i Safari.
