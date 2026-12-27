@@ -95,3 +95,8 @@ till exempel Loopia, One.com eller Namecheap) med företagets organisationsnumme
 - När ett spel finns i App Store: byt etiketten `Kommer snart till App Store`
   mot en länk till spelets App Store-sida. Draklekar har länken sedan 2026-12-12
   (<https://apps.apple.com/se/app/pyre-och-nos-draklekar/id6835108105>), både som knapp på spelsidan och som Smart App Banner i Safari.
+- Glödvägen har sedan 2026-12-27 knappar till Google Play
+  (<https://play.google.com/store/apps/details?id=se.mlz.dragonaventyret>) och till Mac- och
+  Windows-versionen på itch.io (<https://mlz-labs.itch.io/glodvagen>). Etiketten om
+  App Store står kvar tills spelet finns där. Draklekar får sina länkar till
+  Google Play och itch.io först när de sidorna är publicerade.
