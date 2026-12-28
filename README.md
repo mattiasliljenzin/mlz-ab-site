@@ -98,5 +98,6 @@ till exempel Loopia, One.com eller Namecheap) med företagets organisationsnumme
 - Glödvägen har sedan 2026-12-27 knappar till Google Play
   (<https://play.google.com/store/apps/details?id=se.mlz.dragonaventyret>) och till Mac- och
   Windows-versionen på itch.io (<https://mlz-labs.itch.io/glodvagen>). Etiketten om
-  App Store står kvar tills spelet finns där. Draklekar får sina länkar till
-  Google Play och itch.io först när de sidorna är publicerade.
+  App Store står kvar tills spelet finns där. Draklekar har sedan 2026-12-28 en knapp till
+  itch.io (<https://mlz-labs.itch.io/draklekar>, webbläsare, Mac och Windows) och får sin länk till
+  Google Play först när sidan där är publicerad.
