@@ -99,5 +99,5 @@ till exempel Loopia, One.com eller Namecheap) med företagets organisationsnumme
   (<https://play.google.com/store/apps/details?id=se.mlz.dragonaventyret>) och till Mac- och
   Windows-versionen på itch.io (<https://mlz-labs.itch.io/glodvagen>). Etiketten om
   App Store står kvar tills spelet finns där. Draklekar har sedan 2026-12-28 en knapp till
-  itch.io (<https://mlz-labs.itch.io/draklekar>, webbläsare, Mac och Windows) och får sin länk till
-  Google Play först när sidan där är publicerad.
+  itch.io (<https://mlz-labs.itch.io/draklekar>, webbläsare, Mac och Windows) och sedan
+  2026-12-30 en till Google Play (<https://play.google.com/store/apps/details?id=se.mlz.bokstavslek>).
