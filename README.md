@@ -101,3 +101,9 @@ till exempel Loopia, One.com eller Namecheap) med företagets organisationsnumme
   App Store står kvar tills spelet finns där. Draklekar har sedan 2026-12-28 en knapp till
   itch.io (<https://mlz-labs.itch.io/draklekar>, webbläsare, Mac och Windows) och sedan
   2026-12-30 en till Google Play (<https://play.google.com/store/apps/details?id=se.mlz.bokstavslek>).
+- Kontrollera påståendena mot spelen när spelen ändras (genomgång 2026-12-31).
+  Det som lättast blir fel: antal lekar och vänner (Draklekars `scripts/world.gd`
+  och `data/friends.json`), antal knappar (`docs/KNAPPAR.md` i williams-game),
+  hur man kommer in i vuxenläget (`scripts/main_menu.gd` i Draklekar), vad som
+  sparas på enheten (`scripts/progress.gd` i Draklekar) och skärmbilder av
+  menyn och Lyktgläntan.
