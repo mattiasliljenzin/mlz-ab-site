@@ -82,7 +82,7 @@ p { margin: 0 0 1em; text-wrap: pretty; }
   font-family: var(--rubrik); font-size: 1.6rem; color: #fff; text-decoration: none;
   text-shadow: 0 2px 10px rgba(0,0,0,0.5); display: flex; align-items: center; gap: 10px;
 }
-.marke img { width: 40px; height: 40px; filter: drop-shadow(0 2px 6px rgba(0,0,0,0.4)); }
+.marke img { width: 52px; height: 52px; filter: drop-shadow(0 2px 6px rgba(0,0,0,0.4)); }
 .marke:hover { color: var(--guld-ljus); }
 .meny { display: flex; gap: 6px; flex-wrap: wrap; justify-content: flex-end; }
 .meny a {
