@@ -36,6 +36,8 @@ skriptet för Cloudflare Web Analytics, som räknar besök anonymt utan kakor
   (1200x630).
 - `sitemap.xml`, `robots.txt` och `404.html` ligger i roten.
 
+- Studion heter MLZ Labs utåt (2027-01-01). Det juridiska namnet MLZ AB står i
+  copyright, organisationsnummer och integritetspolicyerna, och i sidfoten.
 - Studions logga (den hoprullade draken) ligger i `bilder/mlz/`: `logga.svg` är
   originalet, `logga-liten.webp` märket i sidhuvudet, `favicon.png` flikikonen.
 
