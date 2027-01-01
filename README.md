@@ -36,6 +36,9 @@ skriptet för Cloudflare Web Analytics, som räknar besök anonymt utan kakor
   (1200x630).
 - `sitemap.xml`, `robots.txt` och `404.html` ligger i roten.
 
+- Studions logga (den hoprullade draken) ligger i `bilder/mlz/`: `logga.svg` är
+  originalet, `logga-liten.webp` märket i sidhuvudet, `favicon.png` flikikonen.
+
 ## Titta på sidan lokalt
 
 ```sh
